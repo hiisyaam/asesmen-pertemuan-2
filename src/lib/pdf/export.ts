@@ -57,7 +57,7 @@ export function generateStudentPdf(
 
   doc.setFontSize(10);
   doc.setFont('helvetica', 'bold');
-  doc.text(`Nama Alias: ${session.alias}`, marginX, cursorY);
+  doc.text(`Nama Lengkap: ${session.alias}`, marginX, cursorY);
   cursorY += 6;
   doc.setFont('helvetica', 'normal');
   doc.text(`Status: ${statusText}`, marginX, cursorY);

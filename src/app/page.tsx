@@ -80,8 +80,8 @@ export default function LandingPage() {
 
           <div className="space-y-5">
             <Input
-              label="Nama Alias"
-              placeholder="Masukkan nama aliasmu"
+              label="Nama Lengkap"
+              placeholder="Masukan nama lengkap"
               value={alias}
               onChange={(e) => {
                 setAlias(e.target.value);
@@ -89,7 +89,7 @@ export default function LandingPage() {
               }}
               onKeyDown={(e) => e.key === 'Enter' && handleContinue()}
               error={error}
-              helperText="Gunakan nama panggilan atau inisialmu"
+              helperText="Gunakan nama lengkap masing-masing"
               id="alias-input"
               autoFocus
               maxLength={50}
